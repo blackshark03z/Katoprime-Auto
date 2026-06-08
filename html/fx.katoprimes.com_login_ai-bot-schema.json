@@ -1,0 +1,563 @@
+{
+  "meta": {
+    "url": "https://fx.katoprimes.com/login",
+    "title": "Kato Prime Login Page",
+    "timestamp": "2026-06-07T09:30:57.904Z",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+    "viewport": {
+      "width": 1054,
+      "height": 738
+    }
+  },
+  "forms": [
+    {
+      "index": 0,
+      "id": "",
+      "name": "form_login",
+      "method": "post",
+      "action": "https://fx.katoprimes.com/login_check",
+      "enctype": "application/x-www-form-urlencoded",
+      "selector": "[name=\"form_login\"]",
+      "fieldCount": 6
+    }
+  ],
+  "fields": [
+    {
+      "index": 0,
+      "tag": "input",
+      "type": "text",
+      "id": "form_login__username",
+      "name": "form_login[_username]",
+      "label": "",
+      "placeholder": "Email",
+      "value": "khoicaesar03@gmail.com",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": false,
+      "hiddenByCss": false,
+      "accept": "",
+      "multiple": false,
+      "className": "form-control ",
+      "dataset": {},
+      "selector": "#form_login__username",
+      "options": null,
+      "rect": {
+        "x": 615,
+        "y": 301,
+        "width": 354,
+        "height": 36,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<input type=\"text\" id=\"form_login__username\" name=\"form_login[_username]\" required=\"required\" placeholder=\"Email\" island-placeholder=\"Enter email\" class=\"form-control \" value=\"khoicaesar03@gmail.com\">"
+    },
+    {
+      "index": 1,
+      "tag": "input",
+      "type": "password",
+      "id": "form_login__password",
+      "name": "form_login[_password]",
+      "label": "",
+      "placeholder": "Password",
+      "value": "",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": false,
+      "hiddenByCss": false,
+      "accept": "",
+      "multiple": false,
+      "className": "form-control ",
+      "dataset": {},
+      "selector": "#form_login__password",
+      "options": null,
+      "rect": {
+        "x": 615,
+        "y": 357,
+        "width": 354,
+        "height": 36,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<input type=\"password\" id=\"form_login__password\" name=\"form_login[_password]\" required=\"required\" placeholder=\"Password\" island-placeholder=\"Enter password\" class=\"form-control \">"
+    },
+    {
+      "index": 2,
+      "tag": "input",
+      "type": "hidden",
+      "id": "form_login__csrf_token",
+      "name": "form_login[_csrf_token]",
+      "label": "",
+      "placeholder": "",
+      "value": "***MASKED***",
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": true,
+      "hiddenByCss": true,
+      "accept": "",
+      "multiple": false,
+      "className": "",
+      "dataset": {
+        "name": "token"
+      },
+      "selector": "#form_login__csrf_token",
+      "options": null,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<input type=\"hidden\" id=\"form_login__csrf_token\" name=\"form_login[_csrf_token]\" data-name=\"token\" value=\"febf11d391a07a.TYabnnxxBcR_HswnscT07kKQhMl8u7EPFEt_sPFsp0w.GtH63wpcZ5M4L4lM0PCStAvG7f4U3eBBeBQ6ycIkzBoZ6czYSSNUrjRUvw\">"
+    },
+    {
+      "index": 3,
+      "tag": "input",
+      "type": "checkbox",
+      "id": "form_login__remember_me",
+      "name": "form_login[_remember_me]",
+      "label": "Remember me",
+      "placeholder": "",
+      "value": {
+        "value": "1",
+        "checked": false
+      },
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": false,
+      "hiddenByCss": false,
+      "accept": "",
+      "multiple": false,
+      "className": "",
+      "dataset": {},
+      "selector": "#form_login__remember_me",
+      "options": null,
+      "rect": {
+        "x": 615,
+        "y": 418,
+        "width": 13,
+        "height": 13,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<input type=\"checkbox\" id=\"form_login__remember_me\" name=\"form_login[_remember_me]\" value=\"1\">"
+    },
+    {
+      "index": 4,
+      "tag": "input",
+      "type": "hidden",
+      "id": "form_login__token",
+      "name": "form_login[_token]",
+      "label": "Remember me",
+      "placeholder": "",
+      "value": "***MASKED***",
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": true,
+      "hiddenByCss": true,
+      "accept": "",
+      "multiple": false,
+      "className": "",
+      "dataset": {
+        "controller": "csrf-protection"
+      },
+      "selector": "#form_login__token",
+      "options": null,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<input type=\"hidden\" id=\"form_login__token\" name=\"form_login[_token]\" data-controller=\"csrf-protection\" value=\"7fa98183.R2coA8XbVJqTcdnkJqs-LHxfDOF08tish6mqdLPe9lo.IzVMdpyvONnKBImiVexaXE0zYcwAp67ny5n-M8eToBs2ERlMpLEZ3OU4jA\">"
+    },
+    {
+      "index": 5,
+      "tag": "input",
+      "type": "hidden",
+      "id": "",
+      "name": "__challenge__",
+      "label": "Remember me",
+      "placeholder": "",
+      "value": "",
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": true,
+      "hiddenByCss": true,
+      "accept": "",
+      "multiple": false,
+      "className": "",
+      "dataset": {},
+      "selector": "[name=\"__challenge__\"]",
+      "options": null,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<input type=\"hidden\" name=\"__challenge__\" value=\"\">"
+    },
+    {
+      "index": 6,
+      "tag": "input",
+      "type": "text",
+      "id": "__ai_dump_name__",
+      "name": "",
+      "label": "Dump name",
+      "placeholder": "VD: 03_after_file_selected",
+      "value": "fx.katoprimes.com_login",
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "hiddenByType": false,
+      "hiddenByCss": false,
+      "accept": "",
+      "multiple": false,
+      "className": "",
+      "dataset": {},
+      "selector": "#__ai_dump_name__",
+      "options": null,
+      "rect": {
+        "x": 760,
+        "y": 398,
+        "width": 266,
+        "height": 39,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<input id=\"__ai_dump_name__\" value=\"\" placeholder=\"VD: 03_after_file_selected\" style=\"\n        width:100%;\n        box-sizing:border-box;\n        margin:4px 0 8px;\n        padding:8px;\n        border-radius:6px;\n        border:1px solid #555;\n        background:#222;\n        color:#fff;\n      \">"
+    }
+  ],
+  "buttons": [
+    {
+      "index": 0,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "",
+      "href": "https://fx.katoprimes.com/",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "anon-header__logo",
+      "selector": "",
+      "rect": {
+        "x": 37,
+        "y": 28,
+        "width": 269,
+        "height": 60,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<a href=\"/\" class=\"anon-header__logo\">\n                <img src=\"/uploads/public/assets/2025/04/23/22c1f33ba7b38a323c1fb9db2c9eedf6.png\" alt=\"Kato Prime\">\n            </a>"
+    },
+    {
+      "index": 1,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "EN",
+      "href": "https://fx.katoprimes.com/login#",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "anon-header__lang__current",
+      "selector": "",
+      "rect": {
+        "x": 362,
+        "y": 47,
+        "width": 39,
+        "height": 21,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<a href=\"#\" class=\"anon-header__lang__current\" data-toggle=\"dropdown\">\n                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                            en\n                                            </a>"
+    },
+    {
+      "index": 2,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "English",
+      "href": "https://fx.katoprimes.com/login?sl=1",
+      "disabled": false,
+      "hiddenByCss": true,
+      "className": "dropdown-item",
+      "selector": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<a href=\"/login?sl=1\" class=\"dropdown-item\">\n                                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                                \n                                English\n                            </a>"
+    },
+    {
+      "index": 3,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "REGISTER NOW",
+      "href": "https://fx.katoprimes.com/register/",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "",
+      "rect": {
+        "x": 37,
+        "y": 402,
+        "width": 451,
+        "height": 70,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<a href=\"/register/\">\n                    REGISTER NOW                </a>"
+    },
+    {
+      "index": 4,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "Forgot Password",
+      "href": "https://fx.katoprimes.com/forgot-password",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "",
+      "rect": {
+        "x": 857,
+        "y": 415,
+        "width": 111,
+        "height": 17,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<a href=\"/forgot-password\">\n                            Forgot Password                        </a>"
+    },
+    {
+      "index": 5,
+      "tag": "button",
+      "type": "submit",
+      "id": "form_login_submit",
+      "name": "form_login[submit]",
+      "text": "Login",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#form_login_submit",
+      "rect": {
+        "x": 723,
+        "y": 476,
+        "width": 138,
+        "height": 42,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button type=\"submit\" id=\"form_login_submit\" name=\"form_login[submit]\">\n                Login\n    </button>"
+    },
+    {
+      "index": 6,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "FXBackOffice",
+      "href": "https://fxbackoffice.com/?utm_source=katoprime&utm_medium=crm&utm_campaign=powered_by",
+      "disabled": false,
+      "hiddenByCss": true,
+      "className": "",
+      "selector": "",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<a href=\"https://fxbackoffice.com/?utm_source=katoprime&amp;utm_medium=crm&amp;utm_campaign=powered_by\" target=\"_blank\">FXBackOffice</a>"
+    },
+    {
+      "index": 7,
+      "tag": "button",
+      "type": "submit",
+      "id": "dump_json",
+      "name": "",
+      "text": "Download JSON",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#dump_json",
+      "rect": {
+        "x": 760,
+        "y": 449,
+        "width": 266,
+        "height": 40,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button id=\"dump_json\" style=\"width:100%;margin:4px 0;padding:8px;\">Download JSON</button>"
+    },
+    {
+      "index": 8,
+      "tag": "button",
+      "type": "submit",
+      "id": "dump_html",
+      "name": "",
+      "text": "Download HTML",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#dump_html",
+      "rect": {
+        "x": 760,
+        "y": 497,
+        "width": 266,
+        "height": 40,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button id=\"dump_html\" style=\"width:100%;margin:4px 0;padding:8px;\">Download HTML</button>"
+    },
+    {
+      "index": 9,
+      "tag": "button",
+      "type": "submit",
+      "id": "dump_both",
+      "name": "",
+      "text": "Download JSON + HTML",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#dump_both",
+      "rect": {
+        "x": 760,
+        "y": 545,
+        "width": 266,
+        "height": 40,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button id=\"dump_both\" style=\"width:100%;margin:4px 0;padding:8px;\">Download JSON + HTML</button>"
+    },
+    {
+      "index": 10,
+      "tag": "button",
+      "type": "submit",
+      "id": "copy_json",
+      "name": "",
+      "text": "Copy JSON",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#copy_json",
+      "rect": {
+        "x": 760,
+        "y": 593,
+        "width": 266,
+        "height": 40,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button id=\"copy_json\" style=\"width:100%;margin:4px 0;padding:8px;\">Copy JSON</button>"
+    },
+    {
+      "index": 11,
+      "tag": "button",
+      "type": "submit",
+      "id": "close_dump",
+      "name": "",
+      "text": "Close",
+      "href": "",
+      "disabled": false,
+      "hiddenByCss": false,
+      "className": "",
+      "selector": "#close_dump",
+      "rect": {
+        "x": 760,
+        "y": 641,
+        "width": 266,
+        "height": 40,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<button id=\"close_dump\" style=\"width:100%;margin:4px 0;padding:8px;\">Close</button>"
+    }
+  ],
+  "uploads": [
+    {
+      "index": 0,
+      "tag": "li",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "EN",
+      "value": 0,
+      "className": "dropdown dropdown-languages",
+      "selector": "",
+      "hiddenByCss": false,
+      "rect": {
+        "x": 362,
+        "y": 47,
+        "width": 39,
+        "height": 22,
+        "visibleInViewport": true
+      },
+      "outerHTML": "<li class=\"dropdown dropdown-languages\">\n                    <!-- Menu Toggle Button -->\n                    <a href=\"#\" class=\"anon-header__lang__current\" data-toggle=\"dropdown\">\n                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                            en\n                                            </a>\n                    <ul class=\"dropdown-menu\">\n\n                                                    <a href=\"/login?sl=1\" class=\"dropdown-item\">\n                                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                                \n                                English\n                            </a>\n                        \n                    </ul>\n                </li>"
+    },
+    {
+      "index": 1,
+      "tag": "ul",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "English",
+      "className": "dropdown-menu",
+      "selector": "",
+      "hiddenByCss": true,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<ul class=\"dropdown-menu\">\n\n                                                    <a href=\"/login?sl=1\" class=\"dropdown-item\">\n                                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                                \n                                English\n                            </a>\n                        \n                    </ul>"
+    },
+    {
+      "index": 2,
+      "tag": "a",
+      "type": "",
+      "id": "",
+      "name": "",
+      "text": "English",
+      "className": "dropdown-item",
+      "selector": "",
+      "hiddenByCss": true,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "visibleInViewport": false
+      },
+      "outerHTML": "<a href=\"/login?sl=1\" class=\"dropdown-item\">\n                                                                    <img src=\"/images/flags/gb.png\" width=\"16\" height=\"11\" alt=\"EN\">\n                                \n                                English\n                            </a>"
+    }
+  ],
+  "visibleTexts": [
+    "EN",
+    "REGISTER NOW",
+    "Remember me",
+    "Forgot Password",
+    "Login",
+    "Dump name",
+    "Download JSON",
+    "Download HTML",
+    "Download JSON + HTML",
+    "Copy JSON",
+    "Close"
+  ]
+}

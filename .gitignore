@@ -1,0 +1,7 @@
+__pycache__/
+input/
+output/
+kiot_key.txt
+crash_log.txt
+*.log
+.env
